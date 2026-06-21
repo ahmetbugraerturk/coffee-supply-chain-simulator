@@ -1,0 +1,16 @@
+# Default Part I scenario. Lines beginning with # are ignored.
+part 1
+tmax 60
+smax 5
+freights 6
+seed 304
+time_scale 1.0
+
+clear_graph
+active P1 K1 C2
+edge P1 K1 2
+edge K1 C2 4
+
+producer P1 0.90
+consumer C2 0.90
+strait K1 3

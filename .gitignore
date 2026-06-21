@@ -1,0 +1,7 @@
+*.o
+coffee_sim
+logs_*/
+
+README_for_agent.md
+for_interview.md
+*.txt

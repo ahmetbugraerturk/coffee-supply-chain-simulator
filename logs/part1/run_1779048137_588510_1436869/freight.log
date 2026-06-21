@@ -1,0 +1,34 @@
+time=0 freight=F1 depart from=P1 to=C2 production=P1 demand=D1 q=1 amount=3 route=P1->K1->C2
+time=4 freight=F2 depart from=P1 to=C2 production=P2 demand=D4 q=2 amount=4 route=P1->K1->C2
+time=4 freight=F3 depart from=P1 to=C2 production=P5 demand=D2 q=3 amount=4 route=P1->K1->C2
+time=6 freight=F4 depart from=P1 to=C2 production=P3 demand=D6 q=1 amount=5 route=P1->K1->C2
+time=9 freight=F1 arrived from=P1 at=C2 production=P1 demand=D1 q=1 amount=3 departed=0 arrived=9
+time=10 freight=F5 depart from=P1 to=C2 production=P10 demand=D3 q=3 amount=4 route=P1->K1->C2
+time=11 freight=F6 depart from=P1 to=C2 production=P4 demand=D10 q=1 amount=3 route=P1->K1->C2
+time=12 freight=F7 depart from=P1 to=C2 production=P6 demand=D11 q=1 amount=3 route=P1->K1->C2
+time=13 freight=F2 arrived from=P1 at=C2 production=P2 demand=D4 q=2 amount=4 departed=4 arrived=13
+time=13 freight=F8 depart from=P1 to=C2 production=P12 demand=D5 q=2 amount=5 route=P1->K1->C2
+time=16 freight=F3 arrived from=P1 at=C2 production=P5 demand=D2 q=3 amount=4 departed=4 arrived=16
+time=16 freight=F9 depart from=P1 to=C2 production=P16 demand=D7 q=3 amount=5 route=P1->K1->C2
+time=19 freight=F5 arrived from=P1 at=C2 production=P10 demand=D3 q=3 amount=4 departed=10 arrived=19
+time=19 freight=F10 depart from=P1 to=C2 production=P8 demand=D13 q=1 amount=5 route=P1->K1->C2
+time=22 freight=F8 arrived from=P1 at=C2 production=P12 demand=D5 q=2 amount=5 departed=13 arrived=22
+time=22 freight=F11 depart from=P1 to=C2 production=P7 demand=D17 q=1 amount=1 route=P1->K1->C2
+time=25 freight=F9 arrived from=P1 at=C2 production=P16 demand=D7 q=3 amount=5 departed=16 arrived=25
+time=25 freight=F12 depart from=P1 to=C2 production=P11 demand=D16 q=1 amount=4 route=P1->K1->C2
+time=28 freight=F4 arrived from=P1 at=C2 production=P3 demand=D6 q=1 amount=5 departed=6 arrived=28
+time=28 freight=F13 depart from=P1 to=C2 production=P13 demand=D18 q=1 amount=2 route=P1->K1->C2
+time=31 freight=F10 arrived from=P1 at=C2 production=P8 demand=D13 q=1 amount=5 departed=19 arrived=31
+time=31 freight=F14 depart from=P1 to=C2 production=P14 demand=D24 q=2 amount=2 route=P1->K1->C2
+time=34 freight=F12 arrived from=P1 at=C2 production=P11 demand=D16 q=1 amount=4 departed=25 arrived=34
+time=34 freight=F15 depart from=P1 to=C2 production=P9 demand=D27 q=1 amount=1 route=P1->K1->C2
+time=37 freight=F6 arrived from=P1 at=C2 production=P4 demand=D10 q=1 amount=3 departed=11 arrived=37
+time=37 freight=F16 depart from=P1 to=C2 production=P15 demand=D28 q=3 amount=1 route=P1->K1->C2
+time=40 freight=F14 arrived from=P1 at=C2 production=P14 demand=D24 q=2 amount=2 departed=31 arrived=40
+time=42 freight=F17 depart from=P1 to=C2 production=P17 demand=D26 q=2 amount=2 route=P1->K1->C2
+time=43 freight=F7 arrived from=P1 at=C2 production=P6 demand=D11 q=1 amount=3 departed=12 arrived=43
+time=46 freight=F16 arrived from=P1 at=C2 production=P15 demand=D28 q=3 amount=1 departed=37 arrived=46
+time=49 freight=F13 arrived from=P1 at=C2 production=P13 demand=D18 q=1 amount=2 departed=28 arrived=49
+time=52 freight=F17 arrived from=P1 at=C2 production=P17 demand=D26 q=2 amount=2 departed=42 arrived=52
+time=55 freight=F11 arrived from=P1 at=C2 production=P7 demand=D17 q=1 amount=1 departed=22 arrived=55
+time=58 freight=F15 arrived from=P1 at=C2 production=P9 demand=D27 q=1 amount=1 departed=34 arrived=58

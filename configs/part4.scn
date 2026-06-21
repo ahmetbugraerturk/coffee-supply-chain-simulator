@@ -1,0 +1,33 @@
+# Default Part III scenario. Add or change active nodes and edges here for a
+# different map without changing src/coffee_sim.c.
+part 4
+tmax 60
+smax 5
+freights 6
+seed 304
+time_scale 1.0
+
+clear_graph
+active P1 P2 P3 K1 K2 K3 C1 C2 C3
+edge P1 K1 2
+edge P1 C1 8
+edge K1 C2 4
+edge K1 C1 7
+edge K1 P2 4
+edge K1 K3 10
+edge P2 C2 2
+edge P2 K3 7
+edge P2 K2 5
+edge K3 P3 1
+edge K3 K2 4
+edge K2 C3 3
+
+producer P1 0.90
+producer P2 0.85
+producer P3 0.75
+consumer C1 0.50
+consumer C2 0.90
+consumer C3 0.70
+strait K1 3
+strait K2 5
+strait K3 7

@@ -1,0 +1,37 @@
+# Random custom map example.
+# Main point: names do not have to be P1/C1/K1 anymore.
+# This one is just a pretend map so we can poke the parser.
+
+part 4
+tmax 60
+smax 5
+freights 6
+seed 304
+time_scale 1.0
+logs logs
+
+clear_graph
+producer FarmA 0.90
+producer MountainDepot 0.85
+producer IslandRoaster 0.75
+consumer HarborCafe 0.50
+consumer CityMarket 0.90
+consumer ResortBuyer 0.70
+strait Bosporus 3
+strait CanalGate 5
+strait ReefPass 7
+
+edge FarmA Bosporus 2
+edge FarmA HarborCafe 8
+edge Bosporus HarborCafe 7
+edge Bosporus CityMarket 4
+edge Bosporus MountainDepot 4
+edge Bosporus ReefPass 10
+edge CityMarket MountainDepot 2
+edge CityMarket CanalGate 5
+edge CityMarket ReefPass 8
+edge MountainDepot CanalGate 5
+edge MountainDepot ReefPass 7
+edge CanalGate ResortBuyer 3
+edge CanalGate ReefPass 4
+edge ReefPass IslandRoaster 4
